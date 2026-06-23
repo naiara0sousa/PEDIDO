@@ -1,0 +1,8 @@
+import streamlit as st
+
+st.title("❤️ Nosso Site Especial ❤️")
+
+st.header("Você quer se casar comigo? 💍")
+
+if st.button("SIM ❤️"):
+    st.success("💖 Você fez a escolha mais linda do mundo!")
